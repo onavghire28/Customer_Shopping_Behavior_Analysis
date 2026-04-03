@@ -60,9 +60,9 @@ The study provides clear insights into category-wise performance, customer demog
 ---
 
 ## Project Report 
-- [Project Report](https://github.com/onavghire28/Customer_Shopping-_Behaviour_Analysis/blob/main/Project_report.pdf)
-- [Project PPT](https://github.com/onavghire28/Customer_Shopping-_Behaviour_Analysis/blob/main/Project_PPT.pdf)
-- [Dashboard View](https://github.com/onavghire28/Customer_Shopping-_Behaviour_Analysis/blob/main/Dashboard%20View.pdf)
+- [Project Report](https://github.com/onavghire28/Customer_Shopping_Behavior_Analysis/blob/main/Project_report.pdf)
+- [Project PPT](https://github.com/onavghire28/Customer_Shopping_Behavior_Analysis/blob/main/Project_PPT.pdf)
+- [Dashboard](https://github.com/onavghire28/Customer_Shopping_Behavior_Analysis/blob/main/Dashboard%20View.pdf)
 
 
 ---
